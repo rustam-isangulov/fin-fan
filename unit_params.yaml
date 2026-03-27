@@ -1,0 +1,152 @@
+- unit_type: Alkylation (H2SO4)
+  capacity_unit: bbl/d alkylate
+  ref_capacity: 15000.0
+  n: 0.68
+  f_install: 3.3
+  bec_at_cref_usdM: 85.0
+  ref_direct_installed_usdM: 280.5
+  ref_isbl_today_usdM: 499.851
+- unit_type: AtRes DS
+  capacity_unit: bbl/d of atmospheric resid feed
+  ref_capacity: 30000.0
+  n: 0.7
+  f_install: 3.4
+  bec_at_cref_usdM: 93.6
+  ref_direct_installed_usdM: 318.24
+  ref_isbl_today_usdM: 567.1037
+- unit_type: BTX
+  capacity_unit: t/y of BTX (or ~25,000 bbl/d reformate)
+  ref_capacity: 25000.0
+  n: 0.7
+  f_install: 3.0
+  bec_at_cref_usdM: 93.6
+  ref_direct_installed_usdM: 500.0
+  ref_isbl_today_usdM: 891.0
+- unit_type: CDU1
+  capacity_unit: bbl/d crude feed
+  ref_capacity: 120000.0
+  n: 0.6
+  f_install: 2.6
+  bec_at_cref_usdM: 75.0
+  ref_direct_installed_usdM: 195.0
+  ref_isbl_today_usdM: 347.49
+- unit_type: Coker
+  capacity_unit: bbl/d of coker feed (vacuum resid)
+  ref_capacity: 30000.0
+  n: 0.78
+  f_install: 3.5
+  bec_at_cref_usdM: 112.0
+  ref_direct_installed_usdM: 392.0
+  ref_isbl_today_usdM: 698.544
+- unit_type: DHT1
+  capacity_unit: bbl/d diesel feed
+  ref_capacity: 40000.0
+  n: 0.68
+  f_install: 3.2
+  bec_at_cref_usdM: 47.0
+  ref_direct_installed_usdM: 150.4
+  ref_isbl_today_usdM: 268.0128
+- unit_type: FCC
+  capacity_unit: bbl/d FCC fresh feed
+  ref_capacity: 70000.0
+  n: 0.72
+  f_install: 3.3
+  bec_at_cref_usdM: 131.0
+  ref_direct_installed_usdM: 432.3
+  ref_isbl_today_usdM: 770.3586
+- unit_type: FCC Naphtha Hydrotreater
+  capacity_unit: bbl/d naphtha feed
+  ref_capacity: 35000.0
+  n: 0.65
+  f_install: 3.0
+  bec_at_cref_usdM: 30.0
+  ref_direct_installed_usdM: 90.0
+  ref_isbl_today_usdM: 160.38
+- unit_type: Fuel Gas Plant
+  capacity_unit: t/d
+  ref_capacity: 2730.0
+  n: 0.6
+  f_install: 2.8
+  bec_at_cref_usdM: 16.8
+  ref_direct_installed_usdM: 47.04
+  ref_isbl_today_usdM: 83.8253
+- unit_type: HVU1
+  capacity_unit: bbl/d vacuum tower feed
+  ref_capacity: 60000.0
+  n: 0.6
+  f_install: 2.8
+  bec_at_cref_usdM: 41.0
+  ref_direct_installed_usdM: 114.8
+  ref_isbl_today_usdM: 204.5736
+- unit_type: Isomerization
+  capacity_unit: bbl/d light naphtha feed
+  ref_capacity: 20000.0
+  n: 0.68
+  f_install: 3.0
+  bec_at_cref_usdM: 28.0
+  ref_direct_installed_usdM: 84.0
+  ref_isbl_today_usdM: 149.688
+- unit_type: Naphtha Hydrotreater
+  capacity_unit: bbl/d naphtha feed
+  ref_capacity: 40000.0
+  n: 0.65
+  f_install: 3.0
+  bec_at_cref_usdM: 33.7
+  ref_direct_installed_usdM: 101.1
+  ref_isbl_today_usdM: 180.1602
+- unit_type: Reformate Splitter
+  capacity_unit: bbl/d splitter feed
+  ref_capacity: 25000.0
+  n: 0.6
+  f_install: 2.6
+  bec_at_cref_usdM: 15.0
+  ref_direct_installed_usdM: 39.0
+  ref_isbl_today_usdM: 69.498
+- unit_type: Reformer (CCR)
+  capacity_unit: bbl/d reformer feed
+  ref_capacity: 25000.0
+  n: 0.7
+  f_install: 3.2
+  bec_at_cref_usdM: 75.0
+  ref_direct_installed_usdM: 240.0
+  ref_isbl_today_usdM: 427.68
+- unit_type: Sat Gas Plant
+  capacity_unit: bbl/d (oil eq., 6 Mscf/bbl)
+  ref_capacity: 25000.0
+  n: 0.6
+  f_install: 2.8
+  bec_at_cref_usdM: 22.5
+  ref_direct_installed_usdM: 63.0
+  ref_isbl_today_usdM: 112.266
+- unit_type: Unsat Gas Plant
+  capacity_unit: bbl/d (oil eq., 6 Mscf/bbl)
+  ref_capacity: 25000.0
+  n: 0.65
+  f_install: 3.0
+  bec_at_cref_usdM: 33.7
+  ref_direct_installed_usdM: 101.1
+  ref_isbl_today_usdM: 180.1602
+- unit_type: VGO Desulphurisation
+  capacity_unit: bbl/d VGO feed
+  ref_capacity: 40000.0
+  n: 0.7
+  f_install: 3.3
+  bec_at_cref_usdM: 65.5
+  ref_direct_installed_usdM: 216.15
+  ref_isbl_today_usdM: 385.1793
+- unit_type: VGO Hydrocracker
+  capacity_unit: bbl/d VGO feed
+  ref_capacity: 40000.0
+  n: 0.75
+  f_install: 3.6
+  bec_at_cref_usdM: 112.0
+  ref_direct_installed_usdM: 403.2
+  ref_isbl_today_usdM: 718.5024
+- unit_type: Visbreaker
+  capacity_unit: bbl/d vacuum resid feed
+  ref_capacity: 30000.0
+  n: 0.75
+  f_install: 3.1
+  bec_at_cref_usdM: 33.7
+  ref_direct_installed_usdM: 104.47
+  ref_isbl_today_usdM: 186.1655

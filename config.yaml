@@ -1,0 +1,13 @@
+cost_index: 1.1
+depreciation_years: 20
+indirect_factor: 1.35
+location_factor: 1.2
+nameplate_capacity_bpd: 200000
+onstream_factor: 0.95
+opex_labor_per_bbl: 1.0
+opex_maint_per_bbl: 4.0
+osbl_factor: 0.45
+project_life: 20
+sustaining_capex_pct: 0.0435
+tax_rate: 0.3
+wacc: 0.09
